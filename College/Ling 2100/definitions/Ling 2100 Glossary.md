@@ -2053,3 +2053,915 @@ A conventional pairing of discourse moves: greeting/greeting, question/answer, i
 # Dispreferred
 
 A reply that goes against the expected one (e.g. refusing an invitation), often softened or marked with *well*.
+
+---
+
+# L1
+
+*first language, native language*
+
+The language a person acquires first, as a child (e.g. English for most Americans). Contrast: L2.
+
+---
+
+# L2
+
+*second language*
+
+A language learned after the first one, in a classroom or by immigrating (e.g. French learned in high school).
+
+---
+
+# Babbling
+
+*babble, babbles*
+
+Practice syllables infants produce at 6–8 months, V or CV patterns (*ahh, ma, da*); vowels and stops come before fricatives and clusters.
+
+---
+
+# Telegraphic speech
+
+*telegraphic, telegraphic sentences*
+
+The 24–30-month stage: sentences of content words with the function words left out, like a pay-per-word telegram (*Mommy go fix the roof*).
+
+---
+
+# Perception precedes production
+
+Children hear sound distinctions before they can make them (a child who says *fis* still rejects an adult's *fis* for *fish*).
+
+---
+
+# Word segmentation
+
+Finding where words begin and end in continuous speech; kids get it wrong (*He's hicking up*, *the Morial Park*).
+
+---
+
+# Overextension
+
+*overextend, overextends, over-extension*
+
+Using a word for too broad a category (*kitty* for dogs too).
+
+---
+
+# Underextension
+
+*underextend, underextends, under-extension*
+
+Using a word for too narrow a category (*kitty* only for the family cat); hard to observe because the child just doesn't use the word.
+
+---
+
+# Wug test
+
+*wug, wugs*
+
+Jean Berko Gleason's test of whether kids know a general plural rule: "This is a wug. Now there are two ___" → *wugs*.
+
+---
+
+# Nonce word
+
+*nonce words*
+
+A made-up word (*wug*) used in experiments, so the answer can't have been memorized and must come from a rule.
+
+---
+
+# Overregularization
+
+*overregularize, overregularizes, overregularized, over-regularization*
+
+Applying a regular rule to an irregular word (*I eated, I choosed, goed*).
+
+---
+
+# U-shaped learning curve
+
+*U-shaped curve*
+
+Correct irregular form (memorized *went*) → wrong form once the rule is learned (*goed*) → correct again once exceptions are learned.
+
+---
+
+# Object permanence
+
+Knowing that things still exist when out of sight; one of the facts about the physical world kids must learn.
+
+---
+
+# Joint attention
+
+Two people attending to the same thing, each knowing the other is too, often set up by pointing (babies understand pointing; dogs apparently don't).
+
+---
+
+# CHILDES
+
+An online database of transcripts of children's speech, used for observational research (now requires login).
+
+---
+
+# Wordbank
+
+Stanford's online database of children's vocabulary data (e.g. vocabulary size by age and caregiver education).
+
+---
+
+# Child-directed speech
+
+*motherese, baby talk, CDS*
+
+How adults talk to kids: slower, higher and more variable pitch, repetition, short sentences, diminutives, here-and-now topics, names instead of pronouns.
+
+---
+
+# Universal Grammar
+
+Chomsky's strong nature position: humans are born with built-in knowledge or biases specific to language.
+
+---
+
+# Gavagai problem
+
+*Gavagai*
+
+Quine's puzzle: a word said while pointing at a hopping rabbit could mean its ears, white rabbits, or hopping; learners assume it names the whole object.
+
+---
+
+# Poverty of the stimulus
+
+Chomsky's argument that kids get too little input (and too few corrections) to learn complex syntax, so grammatical rules must be innate (e.g. complex wh-questions).
+
+---
+
+# Nature vs. nurture
+
+*nature/nurture, nature/nurture debate*
+
+The debate over how much of language is innate (Chomsky's Universal Grammar) vs. learned from input and social interaction.
+
+---
+
+# Negative feedback
+
+Correcting a child's grammatical errors. Parents rarely do it explicitly, though they often reformulate ("you *fell* down").
+
+---
+
+# Reformulation
+
+*reformulate, reformulates, recast*
+
+A parent repeating a child's sentence correctly instead of explicitly correcting it ("Uh-oh fall down!" → "Uh-oh, you fell down!").
+
+---
+
+# Critical Period Hypothesis
+
+*critical period*
+
+Montessori and Lenneberg's idea that a first language must be acquired early, before puberty, to fully succeed (e.g. Genie).
+
+---
+
+# Home sign
+
+*home-sign, home signs*
+
+A gesture system a deaf child invents to communicate with a hearing family.
+
+---
+
+# Pidgin
+
+*pidgins*
+
+A simplified contact language with no native speakers, made by people who share no language (e.g. the first stage of Nicaraguan Sign Language).
+
+---
+
+# Creole
+
+*creoles, creolization*
+
+A full language with native speakers that grew out of language contact, often from a pidgin (e.g. Singlish).
+
+---
+
+# Nicaraguan Sign Language
+
+A sign language born in a 1980s Nicaraguan Deaf school: older kids made a pidgin from home signs; younger kids made it a full language (supports innateness and the critical period).
+
+---
+
+# SES
+
+*socio-economic status*
+
+Socio-economic status: income, education, and occupation (e.g. the "word gap" compares high- and low-SES families).
+
+---
+
+# Thirty million word gap
+
+*30 million word gap, word gap*
+
+Hart and Risley's (1995) claim that rich kids hear 30 million more words than poor kids before school; a LENA replication found ~4 million.
+
+---
+
+# LENA
+
+A wearable word-counting device ("a talk pedometer") used to measure and coach how much parents talk to kids.
+
+---
+
+# Heritage speaker
+
+*heritage speakers, heritage language*
+
+Someone who grew up with a family language at home but is dominant in society's language, often less confident reading or writing the heritage language.
+
+---
+
+# Unbalanced bilingual
+
+*unbalanced bilinguals*
+
+A bilingual much stronger in one language than the other (e.g. many heritage speakers).
+
+---
+
+# Code-switching
+
+*code-switch, code-switches, code switching*
+
+Alternating between languages (or varieties) in one conversation or sentence (*Sabes mi school bus no tiene un stop sign?*); not a sign of confusion.
+
+---
+
+# Cognate
+
+*cognates*
+
+Words in different languages descended from the same ancestral word (*father* / Latin *pater*); also helpful for L2 learners (*coffee/café*).
+
+---
+
+# ACTFL scale
+
+*ACTFL*
+
+A scale of L2 proficiency: Novice, Intermediate, Advanced (each low/mid/high); an AP 5 may be only "low intermediate."
+
+---
+
+# Variationist sociolinguistics
+
+*variationist*
+
+The empirical, quantitative study of variation: predicting a linguistic variable from social and linguistic factors (founded by Labov).
+
+---
+
+# Standardized variety
+
+*standardized varieties, standardized*
+
+The variety seen as "correct" and prestigious because its speakers have power.
+
+---
+
+# Minoritized variety
+
+*minoritized varieties, minoritized*
+
+A variety seen as "incorrect" or "lazy" because its speakers have less power (e.g. African American English).
+
+---
+
+# Covert prestige
+
+Positive social value of a stigmatized form, such as sounding cool, unpretentious, or friendly.
+
+---
+
+# Sociolinguistic variable
+
+*sociolinguistic variables*
+
+"Two ways of saying the same thing" whose use can be counted (*runnin'* vs. *running*).
+
+---
+
+# Dependent variable
+
+*dependent variables*
+
+The outcome a study predicts (e.g. how often a speaker centralizes /aɪ/).
+
+---
+
+# Independent variable
+
+*independent variables*
+
+A factor used to predict the dependent variable (e.g. occupation, age, voicing of the following sound).
+
+---
+
+# Centralization
+
+*centralize, centralized, centralizes*
+
+Moving a vowel toward the middle of the mouth; on Martha's Vineyard, /aɪ, aʊ/ → [əɪ, əʊ] signaled island loyalty.
+
+---
+
+# Lexical set
+
+*lexical sets*
+
+A capitalized keyword standing for every word with the same vowel (PRICE, MOUTH, TRAP, FACE).
+
+---
+
+# Formant
+
+*formants, F1, F2*
+
+A resonance of the vocal tract; F1 tracks vowel height (higher F1 = lower vowel), F2 tracks backness (higher F2 = fronter).
+
+---
+
+# Martha's Vineyard
+
+Island studied by Labov (1963): fishermen who wanted to stay centralized PRICE and MOUTH, showing that sound change is socially motivated.
+
+---
+
+# Three waves
+
+*first wave, second wave, third wave*
+
+Eckert's (2012) grouping of sociolinguistic studies: demographic categories (first), local community groups (second), context and persona (third).
+
+---
+
+# Ethnography
+
+*ethnographic*
+
+Studying a community by spending a long time inside it (e.g. Eckert's years in a Detroit-area high school).
+
+---
+
+# Indexical field
+
+*indexical fields, indexes, indexing*
+
+The cluster of social meanings a form can point to (breathy voice → sultriness).
+
+---
+
+# Enregistered
+
+*enregisterment, enregistered style*
+
+A bundle of features recognized by a community as a named way of talking (the Femme Fatale voice).
+
+---
+
+# Persona
+
+*personas*
+
+A recognizable social type a speaker performs (Heath's "diva" at a barbecue; Tech Bro).
+
+---
+
+# Intra-speaker variation
+
+The same person speaking differently across contexts (the focus of the third wave).
+
+---
+
+# Apparent time
+
+Inferring change over time by comparing generations at one moment (Georgia Boomers sound more Southern than Gen Z).
+
+---
+
+# Ethnolect
+
+*ethnolects*
+
+A variety associated with an ethnic group (African American English is the best studied).
+
+---
+
+# African American English
+
+*AAE*
+
+An ethnolect with features like habitual *be*, null copula, past *bin*, *finna*, multiple negation, and consonant-cluster reduction.
+
+---
+
+# Null copula
+
+No *is/are* where standard English requires one (*she in school*).
+
+---
+
+# Habitual be
+
+*habitual "be"*
+
+*Be* marking something that happens regularly (*she be in school* = she's regularly in school).
+
+---
+
+# Multiple negation
+
+*double negation, double negative*
+
+More than one negative word in a clause (*ain't got no problems*, *don't have no*).
+
+---
+
+# Non-rhoticity
+
+*non-rhotic*
+
+Not pronouncing /r/ after a vowel (*brotha*).
+
+---
+
+# Monophthongization
+
+*monophthongized*
+
+A diphthong becoming a single vowel (Southern PRIZE as [aː]).
+
+---
+
+# Northern Cities Shift
+
+*NCS, Northern Cities Vowel Shift*
+
+A receding vowel shift around the Great Lakes (e.g. Detroit) raising/fronting TRAP and LOT; used more by Eckert's Burnouts.
+
+---
+
+# Southern Vowel Shift
+
+A receding Southern US shift: DRESS and TRAP raise/front, FACE lowers/backs, PRIZE monophthongizes.
+
+---
+
+# Low-Back Merger Shift
+
+*California vowel shift*
+
+A spreading shift: LOT and THOUGHT merge, DRESS and TRAP lower and back.
+
+---
+
+# PIN/PEN merger
+
+/ɪ/ and /ɛ/ pronounced the same before nasals (*pin* = *pen*), concentrated in the US South.
+
+---
+
+# Jocks and Burnouts
+
+Eckert's (1990) second-wave study of a Detroit-suburb high school: anti-school, city-oriented Burnouts used more multiple negation and Northern Cities Shift features.
+
+---
+
+# Semiotic resource
+
+*semiotic resources*
+
+Anything that carries social meaning, such as clothing or a way of speaking.
+
+---
+
+# Breathy voice
+
+*breathy*
+
+Voicing with air leaking through loosely closed vocal folds; indexes sultriness (Marilyn Monroe, Barbara Stanwyck).
+
+---
+
+# Modal voice
+
+Ordinary voicing, neither breathy nor creaky (Katharine Hepburn's Screwball Heroine).
+
+---
+
+# Creaky voice
+
+*creaky, vocal fry*
+
+Low, irregular vocal-fold vibration.
+
+---
+
+# Falsetto
+
+A very high voice register above normal speaking pitch (Heath at the barbecue).
+
+---
+
+# Exonym
+
+*exonyms*
+
+A name outsiders use for a group that members wouldn't use for themselves (Tech Bro, Trad Wife).
+
+---
+
+# Language family
+
+*language families*
+
+Languages argued to share a common ancestor (e.g. Indo-European, Sino-Tibetan).
+
+---
+
+# Proto-language
+
+*proto-languages*
+
+The reconstructed ancestor of a language family; reconstructed forms are marked with \* (\**méh₂tēr* "mother").
+
+---
+
+# Proto-Indo-European
+
+*PIE*
+
+The extinct, reconstructed ancestor of Indo-European, probably spoken by the Kurgan cultures of the steppe in the Neolithic.
+
+---
+
+# Indo-European
+
+The family of English, French, Russian, Hindi, Persian, Greek and more; the largest by speakers (~3.2 billion).
+
+---
+
+# Grimm's Law
+
+PIE → Germanic sound change: voiced stops → voiceless, voiceless stops → fricatives (*père/father, trois/three, dix/ten*).
+
+---
+
+# Swadesh list
+
+*Swadesh lists*
+
+A list of basic, easy-to-elicit words unlikely to be borrowed, used to test relatedness (not *coffee*, which spread with the drink).
+
+---
+
+# Systematic sound change
+
+*systematic sound changes, regular sound change*
+
+A sound change that applies to every word with that sound in that position (e.g. Grimm's Law p → f), producing regular correspondences between related languages.
+
+---
+
+# Kurgan
+
+*Kurgan cultures*
+
+Steppe cultures with burial pits, horses, oxen, and wheels; probably the speakers of Proto-Indo-European.
+
+---
+
+# Language isolate
+
+*isolate, isolates*
+
+A language with no known relatives (Basque, Ainu, Burushaski).
+
+---
+
+# Norman Conquest
+
+The 1066 French-speaking invasion of England, which gave English its "fancier" Latinate words (*beef, mutton, mansion, construct*).
+
+---
+
+# Jespersen's Cycle
+
+The cycle in negation: the negator weakens, is reinforced by a second word, which becomes the new negator (*je ne dis* → *je ne dis pas* → *je dis pas*).
+
+---
+
+# Semantic change
+
+How word meanings change over time (broadening, narrowing, bleaching, pejoration, grammaticalization...).
+
+---
+
+# Broadening
+
+A word's meaning getting wider (*holiday*: holy day → any day off).
+
+---
+
+# Narrowing
+
+A word's meaning getting narrower (*meat*: food → animal flesh).
+
+---
+
+# Bleaching
+
+*bleached*
+
+A word losing the force of its meaning (*awesome*: full of awe → great).
+
+---
+
+# Pejoration
+
+A word's meaning getting more negative (*mistress*; *stink*: any smell → bad smell).
+
+---
+
+# Amelioration
+
+*ameliorization*
+
+A word's meaning getting more positive (*terrific, wicked*).
+
+---
+
+# Euphemism treadmill
+
+Polite replacement words keep picking up negative associations, so new ones are needed (*privy → toilet → bathroom → restroom*).
+
+---
+
+# Grammaticalization
+
+*grammaticalize, grammaticalized, grammaticization*
+
+A content word becoming a function word, often with phonetic reduction (*will* "want" → future; *going to* → *gonna*).
+
+---
+
+# Semi-modal
+
+*semi-modals*
+
+A multiword expression becoming a modal (*have to, need to, have got to*): grammaticalization in progress.
+
+---
+
+# Subjectification
+
+A meaning coming to express the speaker's attitude (*while* "during" → *while* "although").
+
+---
+
+# Mutual intelligibility
+
+*mutually intelligible*
+
+Whether speakers of two varieties can understand each other; a somewhat objective test of language vs. dialect.
+
+---
+
+# EGIDS
+
+*Expanded Graded Intergenerational Disruption Scale*
+
+A scale of language vitality, from International (English) through Shifting (Hawaiian), Moribund (Tofa), and Dormant (Manx) to Extinct (Powhatan).
+
+---
+
+# Moribund
+
+Only the grandparent generation and older still speak the language (Tofa, Siberia).
+
+---
+
+# Language shift
+
+*shifting*
+
+A community gradually switching to another language and not passing its own to children (e.g. Okinawan → Japanese).
+
+---
+
+# Revitalization
+
+*revitalize, revitalized, language revitalization*
+
+Community efforts to expand an endangered language's use and status: signage, schools, media (Hebrew, Maori).
+
+---
+
+# Language nest
+
+*language nests*
+
+A preschool taught in an endangered language (Maori preschools in New Zealand).
+
+---
+
+# Parallel corpus
+
+*parallel corpora*
+
+The same text in two languages, aligned; one way linguists document endangered languages.
+
+---
+
+# Text as data
+
+The bottom-up, data-driven analysis of large written corpora instead of theory-first representations.
+
+---
+
+# Digital humanities
+
+Computational study of literature and culture (e.g. fiction getting less gender-stereotyped).
+
+---
+
+# Computational social science
+
+Studying society through data such as tweets or product labels (e.g. partisan words after mass shootings).
+
+---
+
+# Corpus linguistics
+
+Using corpora to study language itself (e.g. dependency length minimization; negation in bad reviews).
+
+---
+
+# Annotation
+
+*annotations, annotated*
+
+Labels added on top of text, often a judgment not obvious from the text (a tweeter's party, a sentence's dependencies).
+
+---
+
+# Hypernym
+
+*hypernyms*
+
+A word for a broader category (*animal* is a hypernym of *dog*).
+
+---
+
+# Hyponym
+
+*hyponyms*
+
+A word for a narrower category (*poodle* is a hyponym of *dog*).
+
+---
+
+# Vector
+
+*vectors, word vector, word vectors, word embedding*
+
+An ordered list of numbers, a point or arrow in space; words can be represented as vectors so meaning becomes math.
+
+---
+
+# Cosine similarity
+
+How closely two vectors point the same way (1 = same direction); purple is closer to violet than to green.
+
+---
+
+# Valence
+
+Pleasantness as a number (*win* 0.9, *lose* 0.1); with arousal and dominance, Osgood's 1957 emotional word vectors.
+
+---
+
+# Sentiment analysis
+
+Automatically detecting the emotional valence (positive/negative) of text.
+
+---
+
+# Distributional hypothesis
+
+*company it keeps*
+
+Firth's idea that words with similar meanings appear in similar contexts: "You shall know a word by the company it keeps."
+
+---
+
+# Word-by-context matrix
+
+*word-context matrix*
+
+A table counting how often each word appears near each context word; each word's column is its vector.
+
+---
+
+# Collocation
+
+*collocations, collocational*
+
+Words that tend to occur together (*cute* with *dog*).
+
+---
+
+# Word2Vec
+
+A method that builds compressed word vectors by guessing a word from its collocational context.
+
+---
+
+# GloVe
+
+A method that builds word vectors from the probability of two words occurring as neighbors.
+
+---
+
+# Pre-trained
+
+*pre-training, pretrained*
+
+Built once on a massive corpus, then reused (downloaded word vectors; a language model before fine-tuning).
+
+---
+
+# Language model
+
+*language models, LM, LMs*
+
+A system trained to predict words from their context (BERT, ChatGPT).
+
+---
+
+# Masked language model
+
+*masked LM, BERT, masked-word prediction*
+
+A language model trained to fill in randomly blanked-out words (15%) from both left and right context, plus next-sentence prediction.
+
+---
+
+# Next-sentence prediction
+
+Training a model to tell whether two sentences really appeared next to each other in a corpus.
+
+---
+
+# Fine-tuning
+
+*fine-tune, fine-tuned*
+
+Extra training of a pre-trained model on data for a specific downstream task (spam, hate speech, sentiment).
+
+---
+
+# Downstream task
+
+*downstream tasks*
+
+The practical task a pre-trained model is fine-tuned for (e.g. spam classification).
+
+---
+
+# Generative language model
+
+*generative LM, generative LMs*
+
+A language model that predicts the next word from the left context (ChatGPT, Llama, Gemini).
+
+---
+
+# Teacher forcing
+
+Training a model to predict word *i*+1 from the actual word *i*, not its own guess for *i*.
+
+---
+
+# Alignment
+
+Training a model with human feedback to be helpful, honest, and harmless, not just to predict plausible internet text.

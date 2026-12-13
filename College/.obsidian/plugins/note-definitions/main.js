@@ -1687,23 +1687,15 @@ Run 'List duplicate definitions' to review and resolve the duplicated definition
     this.localDefs.clear();
   }
   async loadGlobals() {
-    const retry = useRetry();
-    let globalFolder = null;
-    await retry.exec(() => {
-      globalFolder = this.app.vault.getFolderByPath(
-        this.getGlobalDefFolder()
-      );
-      if (!globalFolder) {
-        retry.setShouldRetry();
-      }
-    });
+    // Local patch (no root definitions folder needed): the global folder is optional.
+    // Look it up once instead of retrying (the old retry threw when it was missing, which
+    // aborted loading before the scoped folders below; onLayoutReady reloads anyway).
+    const globalFolder = this.app.vault.getFolderByPath(
+      this.getGlobalDefFolder()
+    );
     const definitions = [];
     if (globalFolder) {
       definitions.push(...await this.parseFolder(globalFolder));
-    } else {
-      logWarn(
-        "Global definition folder not found, unable to load global definitions"
-      );
     }
     if (getSettings().enableTagDefFileDiscovery) {
       definitions.push(...await this.parseTaggedFiles());
@@ -3182,8 +3174,10 @@ var NoteDefinition = class extends import_obsidian13.Plugin {
     );
     this.registerEvent(
       this.app.vault.on("create", (file) => {
-        const settings = getSettings();
-        if (file.path.startsWith(settings.defFolder)) {
+        // Local patch (no root definitions folder needed): also refresh when a scoped
+        // "definitions" folder, or a file inside one, is created anywhere in the vault
+        const mgr = this.defManager;
+        if (file.path.startsWith(mgr.getGlobalDefFolder()) || file.path.split("/").includes(mgr.getScopedDefFolderName())) {
           this.fileExplorerDeco.run();
           this.refreshDefinitions();
         }

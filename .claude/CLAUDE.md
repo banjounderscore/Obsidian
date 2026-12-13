@@ -21,6 +21,7 @@ This repo is my Obsidian vault of college notes. The Obsidian vault root is `Col
 - **Practice-exam material not in the slides** still goes in, flagged with **⚠️** ("on the practice exam but not in the slides"). Include a practice-exam answer key at the end with a short "why" for each answer.
 - **Teach from scratch**: someone with no background should be able to learn everything from the notes. But be **concise**: just enough detail, no padding, no repetition.
 - **Unit numbering matches the course** (e.g. Exam 2 covers Units 5–8, so headings start at "Unit 5", not "1").
+- **A definition starts its own line** (`**Term** = ...`), never buried mid-sentence or in a parenthetical. Don't pack several items or categories into one line with semicolons (e.g. "regular *-ed*...; suppletive...; ablaut..."); make it a list, with sub-bullets for examples.
 - **Define every term exactly once, at its first use.** Never use a term before it's defined, and never restate a definition right after giving it. If there's a useful hint or mnemonic (an etymology, an image), fold it into the first definition instead of adding a separate "memory hook" line.
 - **Examples must be clear and obvious.** Don't cram long examples into a table cell where they wrap mid-line. Language-data examples (interlinear glosses) go in their own small aligned table: top row = original, middle row = morpheme-by-morpheme gloss, bottom row = plain English, one column per word or morpheme.
 - **No all caps for ordinary words**; it reads as aggressive. Emphasize with bold (**not**), and write conceptual metaphors in sentence case ("Time is money", or *time is money* mid-sentence), not TIME IS MONEY. All caps is only for real abbreviations and labels (NP, SVO, NLP, gloss labels like ACC/1SG, dependency tags like NSUBJ). This applies to diagram labels too.
@@ -67,7 +68,7 @@ Draw diagrams with TikZ in ` ```tikz ` blocks (rendered by the obsidian-tikzjax 
 
 ## Glossary (Note Definitions plugin)
 
-`College/<Course>/definitions/<Course> Glossary.md`, in the plugin's "consolidated" format. A `definitions` folder inside a course folder only applies to notes in that course folder (local patch 3 below); `College/definitions/` (the plugin's global folder, now empty) applies to every note, so put only cross-course terms there.
+`College/<Course>/definitions/<Course> Glossary.md`, in the plugin's "consolidated" format. Every folder named `definitions` is found wherever it is in the vault, and applies only to notes under its parent folder (local patches 3–4 below). There's no root `College/definitions/` folder and none is needed; a cross-course term would go in a `College/definitions/` folder, which would then apply to every note.
 
 ```
 # Term
@@ -90,7 +91,7 @@ Two community plugins in `College/.obsidian/plugins/` are **locally patched** an
 
 | Plugin | Original version | Patches |
 |---|---|---|
-| `note-definitions` | 0.33.0 | (1) `rebuildHTML` skips `SCRIPT/STYLE/CODE/PRE/svg` so it doesn't rewrite TikZ source; (2) `onLayoutReady` reloads definitions and redraws open notes (`refreshOpenNotes`), so definitions work on startup; (3) folder-scoped definitions folders: any folder named like the global def folder (`definitions`) outside it is loaded too, but only applies to notes under that folder's parent (`applyScopedDefFolders`, called from `updateActiveFile` when a note has no `def-context`; also `isDefFile`, `loadGlobals` with per-scope duplicate checks, `getDefFilesAndFolders`, and a rebuild at the end of `loadUpdatedFiles`) |
+| `note-definitions` | 0.33.0 | (1) `rebuildHTML` skips `SCRIPT/STYLE/CODE/PRE/svg` so it doesn't rewrite TikZ source; (2) `onLayoutReady` reloads definitions and redraws open notes (`refreshOpenNotes`), so definitions work on startup; (3) folder-scoped definitions folders: any folder named like the global def folder (`definitions`) outside it is loaded too, but only applies to notes under that folder's parent (`applyScopedDefFolders`, called from `updateActiveFile` when a note has no `def-context`; also `isDefFile`, `loadGlobals` with per-scope duplicate checks, `getDefFilesAndFolders`, and a rebuild at the end of `loadUpdatedFiles`); (4) no root `definitions` folder needed: `loadGlobals` looks the global folder up once with no retry (the original retry threw when it was missing, aborting before the scoped folders loaded) and doesn't warn, and the vault `create` handler refreshes when a `definitions` folder or a file in one is created anywhere |
 | `obsidian-tikzjax` | 0.5.2 | the `tikz` code-block processor listens for `tikzjax-load-finished` on the block element itself (with `stopPropagation`), so dark-mode recoloring still runs when reading view has the section detached |
 
 ## Git
