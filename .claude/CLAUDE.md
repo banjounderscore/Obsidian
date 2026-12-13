@@ -87,11 +87,12 @@ Definition text (one or two sentences, with an example).
 
 ## Plugins: local patches (don't undo)
 
-Two community plugins in `College/.obsidian/plugins/` are **locally patched** and **version-pinned to `999.0.0`** in their `manifest.json` so Obsidian won't update them over the patches. Each patch is marked `// Local patch` in `main.js`. If a plugin ever gets updated, re-apply its patches:
+Three community plugins in `College/.obsidian/plugins/` (and `obsidian-git` in `Tutoring/.obsidian/plugins/` too) are **locally patched** and **version-pinned to `999.0.0`** in their `manifest.json` so Obsidian won't update them over the patches. Each patch is marked `// Local patch` in `main.js`. If a plugin ever gets updated, re-apply its patches:
 
 | Plugin | Original version | Patches |
 |---|---|---|
 | `note-definitions` | 0.33.0 | (1) `rebuildHTML` skips `SCRIPT/STYLE/CODE/PRE/svg` so it doesn't rewrite TikZ source; (2) `onLayoutReady` reloads definitions and redraws open notes (`refreshOpenNotes`), so definitions work on startup; (3) folder-scoped definitions folders: any folder named like the global def folder (`definitions`) outside it is loaded too, but only applies to notes under that folder's parent (`applyScopedDefFolders`, called from `updateActiveFile` when a note has no `def-context`; also `isDefFile`, `loadGlobals` with per-scope duplicate checks, `getDefFilesAndFolders`, and a rebuild at the end of `loadUpdatedFiles`); (4) no root `definitions` folder needed: `loadGlobals` looks the global folder up once with no retry (the original retry threw when it was missing, aborting before the scoped folders loaded) and doesn't warn, and the vault `create` handler refreshes when a `definitions` folder or a file in one is created anywhere |
+| `obsidian-git` | 2.40.0 | `hasTooBigFiles` (the pre-commit size check that runs when the remote is GitHub) stats files outside the vault (vault path starting `../`, since the repo root is above the vault) from disk with `fs`, instead of through the vault adapter, which throws "Path ... is outside the vault" and aborts the commit. Patched in both the College and Tutoring copies |
 | `obsidian-tikzjax` | 0.5.2 | the `tikz` code-block processor listens for `tikzjax-load-finished` on the block element itself (with `stopPropagation`), so dark-mode recoloring still runs when reading view has the section detached |
 
 ## Git

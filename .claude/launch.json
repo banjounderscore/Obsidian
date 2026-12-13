@@ -1,1 +1,0 @@
-{"version":"0.0.1","configurations":[{"name":"jscheck","runtimeExecutable":"python","runtimeArgs":["-I","-m","http.server","8766","--directory","C:/Users/banjo/AppData/Local/Temp/claude/s/867057285455/scratchpad/jscheck"],"port":8766}]}
