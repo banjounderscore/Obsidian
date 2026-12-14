@@ -2448,6 +2448,8 @@ A recognizable social type a speaker performs (Heath's "diva" at a barbecue; Tec
 
 # Intra-speaker variation
 
+*intraspeaker variation, intra-speaker*
+
 The same person speaking differently across contexts (the focus of the third wave).
 
 ---
@@ -2965,3 +2967,49 @@ Training a model to predict word *i*+1 from the actual word *i*, not its own gue
 # Alignment
 
 Training a model with human feedback to be helpful, honest, and harmless, not just to predict plausible internet text.
+
+---
+
+# Categorical variable
+
+*categorical variables*
+
+A variable with separate variants that you count, measured as a percentage: (ING) *runnin'* vs. *running*.
+
+---
+
+# Continuous variable
+
+*continuous variables*
+
+A variable that lies along a number line, like a vowel's formant values in Hz.
+
+---
+
+# Regional variation
+
+Differences in how people talk depending on where they're from (e.g. the Northern Cities and Southern Vowel Shifts).
+
+---
+
+# Grammatical change
+
+*grammatical changes*
+
+Change in a language's morphology or syntax, like English losing case marking, or Jespersen's Cycle.
+
+---
+
+# Case marking
+
+*case-marking*
+
+Changing a noun's form to show its role in the sentence: *he / him / his*.
+
+---
+
+# Nearest neighbors
+
+*nearest neighbor, nearest neighbours*
+
+The words whose vectors are most similar to a given word's (e.g. *gay*: *cheerful* in the 1900s, *homosexual* in the 1990s).

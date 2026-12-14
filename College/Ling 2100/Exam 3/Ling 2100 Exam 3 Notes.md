@@ -308,6 +308,8 @@ Even a **5 on an AP** exam may be only "low intermediate." Some people can barel
 
 **Synchronic variation** = differences across speakers at one time. It's a **snapshot of diachronic change** (change over time): some people keep the older form while others pioneer the newer one.
 
+**Intraspeaker variation** = differences **within one** speaker across contexts, audiences, and goals (casual chat vs. a job interview).
+
 Sociolinguists ask:
 - **how** people vary (measurable) and **why** (much harder to measure)
 - how the way someone talks affects how they're **perceived**
@@ -357,7 +359,9 @@ Centralization is an **older** form, yet it was **stronger in young fishermen** 
 **Index** = to point to or signal a social meaning. The centralized diphthong indexes **orientation toward the island**, so sound change (and resistance to it) is **socially motivated** and must be read through local history.
 
 ## The sociolinguistic variable
-**Sociolinguistic variable** = "**two ways of saying the same thing**," counted to form the **dependent variable** (the outcome predicted).
+**Sociolinguistic variable** = "**two ways of saying the same thing**," counted to form the **dependent variable** (the outcome predicted). It comes in two kinds:
+- **Categorical variable** = one with separate variants that you count, like yes/no: measured as a **percentage**.
+- **Continuous variable** = one that lies along a number line, like a vowel's formant values in Hz.
 
 | Variable | Kind | Type | Measure |
 |---|---|---|---|
@@ -387,7 +391,7 @@ Her "Three Waves" paper (2,000+ citations) sorts studies by their **key independ
 |---|---|---|
 | **First** | **demographic** categories: gender, ethnicity, age, region, SES | Southern accent by age and gender; AAE; Labov's (ING) by class |
 | **Second** | the **community's own groupings**, maybe illegible to outsiders | Martha's Vineyard fishermen vs. tourist-oriented; Jocks and Burnouts |
-| **Third** | **audience, context, goals, persona**; **intra-speaker variation** (the same person across contexts) | Podesva's "Heath"; Jeong's Hollywood archetypes |
+| **Third** | **audience, context, goals, persona**: **intraspeaker variation** | Podesva's "Heath"; Jeong's Hollywood archetypes |
 
 Third-wave terms:
 
@@ -434,6 +438,9 @@ Glass's Georgia Tech vowel plots by ethnicity show the vowel pattern: Black spea
 - Speakers use AAE features to different degrees, intersecting with gender, SES/occupation, region, and context, and may **code-switch** depending on who they're talking to.
 
 ### Region
+**Regional variation** = differences in how people talk depending on where they're from.
+
+**Merger** = two sounds that used to be different becoming one, so pairs of words sound the same (LOT/THOUGHT merged: *cot* = *caught*).
 
 | Shift | Status | Changes |
 |---|---|---|
@@ -584,6 +591,8 @@ English has *f* and *th* where other Indo-European languages keep *p* and *t*:
 | *three* | *tris* | *tres* | *trí* |
 
 ## Swadesh lists
+**Borrowing** = taking a word from another language (a **loanword**): English *coffee*, *café*, *mutton*.
+
 **Swadesh list** (after Morris Swadesh) = a list of basic words that are **easy to elicit** and **unlikely to be borrowed** (body parts, numbers, family members).
 - usually in spelling, not IPA, assuming spelling is roughly phonetic
 - *coffee* would be a bad item: it spread **with the drink**, so similar forms show borrowing, not shared ancestry
@@ -678,8 +687,12 @@ Largest families by speakers (Wikipedia table on the slide):
 (The class's language presentations were mostly Indo-European, especially Romance.)
 
 ## Changes in the history of English
+**Grammatical change** = a change in a language's morphology or syntax, as opposed to its sounds or word meanings (Jespersen's Cycle, below, is another).
+
+**Case marking** = changing a noun's form to show its role in the sentence (subject, object, possessor), like *he* / *him* / *his*.
+
 English lost a lot of its old morphology:
-- **case marking** (survives on pronouns and possessive *'s*)
+- **case marking** (survives only on pronouns and possessive *'s*)
 - the informal 2nd-person ***thou*** (other Romance and Germanic languages keep one: French *tu*, German *du*)
 - the **dual** pronoun ***wit*** "we two"
 - **vowel change for tense** (survives in ablaut verbs: *swim/swam*)
@@ -744,6 +757,7 @@ Stage III, colloquial French (*ne* dropped):
 | I | say | not |
 
 ## Semantic change
+**Semantic change** = a change in what a word means over time.
 
 | Type | Definition | Example |
 |---|---|---|
@@ -926,6 +940,10 @@ Knowing a word means knowing:
 
 **Cosine similarity** = how closely two vectors point the same way (1 = same direction, 0 = unrelated).
 
+**Word vector** (word embedding) = a word's meaning as a vector, built so that words used in similar ways get similar vectors.
+
+**Nearest neighbors** = the words whose vectors are most similar (highest cosine similarity) to a given word's: *dog*'s are words like *puppy, cat*.
+
 **Old idea 1: RGB colors** (1800s light and photography research): cosine similarity shows **purple is closer to violet than to green**.
 
 | Color | R | G | B |
@@ -955,7 +973,7 @@ Length-3 vectors are about a human's limit; computers handle **any length**. But
 - **J.R. Firth** (British corpus linguist, 1890–1960): "**You shall know a word by the company it keeps**": words with similar meanings appear in similar contexts.
 - In Reddit comments, *dog* and *cat* appear near *cute*, and *election* near *American*.
 
-**Word-by-context matrix** = a table counting how often each word appears near each context word. Each word's column is its vector:
+**Word-by-context matrix** (word-context matrix) = a table counting how often each word appears near each context word. Each word's column is its vector:
 
 | Context word | *dog* | *cat* | *election* |
 |---|---|---|---|

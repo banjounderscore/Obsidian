@@ -463,6 +463,17 @@ tags: [linguistics, ling2100, exam-prep]
 > [!success]- Answer
 > **C.** Many persona labels are applied from outside.
 
+## Variable types
+
+**10.20** A sociolinguist measures the F2 of each speaker's PRICE onset in Hz. This is a:
+- A. categorical variable
+- B. lexical set
+- C. continuous variable
+- D. language isolate
+
+> [!success]- Answer
+> **C.** Formant values lie along a number line, so it's continuous. A categorical variable (A) is counted as a %, like (ING). A lexical set (B) is a keyword like PRICE standing for all words with that vowel.
+
 ---
 
 # Unit 11 — Language Families and Language Change
@@ -634,6 +645,17 @@ tags: [linguistics, ling2100, exam-prep]
 
 > [!success]- Answer
 > **D.** The new meaning expresses the speaker's attitude (a concession). Concrete → abstract (C) is like *grasp* an object → *grasp* an idea.
+
+## Grammatical change
+
+**11.19** Which is a **grammatical** change, rather than a sound change or a semantic change?
+- A. English losing case marking everywhere except pronouns (*he/him/his*)
+- B. *holiday* broadening from "holy day" to any day off
+- C. Grimm's Law: [p] → [f]
+- D. English borrowing *mutton* from French
+
+> [!success]- Answer
+> **A.** Losing case marking changes the morphology. B is semantic change, C is a sound change, D is borrowing.
 
 ---
 
@@ -924,6 +946,17 @@ tags: [linguistics, ling2100, exam-prep]
 > [!success]- Answer
 > **D.** A–C describe human reading.
 
+## Nearest neighbors
+
+**13.17** In Hamilton et al.'s word vectors, *gay*'s **nearest neighbors** shifted from *cheerful, frolicsome* to *homosexual, lesbian*. Nearest neighbors are:
+- A. the words right before and after it in a sentence
+- B. its hypernyms
+- C. the words whose vectors are most similar to its vector
+- D. its translations
+
+> [!success]- Answer
+> **C.** Similar vectors (high cosine similarity) mean similar usage, so the neighbors track meaning, and semantic change over time. A is just its context in one sentence.
+
 ---
 
 # Mixed and Short-Answer
@@ -985,3 +1018,13 @@ tags: [linguistics, ling2100, exam-prep]
 > - **"Thirty million"**: a LENA replication with 49,765 hours of data put the gap at ~4 million.
 > - **"Words"**: which words count? Overheard speech, TV, YouTube, other languages? (Word counts also differ between isolating and polysynthetic languages.)
 > - **"Gap"**: frames rich kids as the norm and poor families as the problem (victim-blaming?); the problem might be schools or society.
+
+**M.8** Compare L1 acquisition with L2 learning. Give at least three differences and one similarity.
+
+> [!success]- Answer
+> - **Incentive**: a baby needs language for everything; a classroom learner needs a grade (an immigrant's incentive is strong).
+> - **Practice**: all day vs. a few hours a week.
+> - **What comes first**: spoken here-and-now words vs. vocabulary lists and written forms.
+> - **Prior knowledge**: a baby has nothing to transfer; an L2 learner has an L1, literacy, and world knowledge (**transfer**, helpful or not).
+> - **Success**: everyone succeeds at an L1; L2 success is highly variable (the ACTFL scale; maybe a critical period).
+> - **Similarity**: both build rules from input rather than just imitating, so both make rule-based errors (overregularization, L1 transfer).

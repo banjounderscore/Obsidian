@@ -40,7 +40,7 @@ tags: [linguistics, ling2100, exam-prep]
 | **Overextension** | too broad | *kitty* for dogs; *uh-oh* for intentional acts |
 | **Underextension** | too narrow (hard to observe) | *kitty* only for the family cat; "not nuts, just pistachios" |
 
-**U-shaped curve**: correct *went* (memorized) → wrong *goed* (rule learned, overapplied) → correct *went* (exceptions learned).
+**U-shaped learning curve**: correct *went* (memorized) → wrong *goed* (rule learned, overapplied) → correct *went* (exceptions learned).
 
 Regular *-ed* has three allomorphs:
 - /t/ *walked*
@@ -97,11 +97,17 @@ Overall ≈ Manner Maxim. Studied mostly in industrialized societies; the **Kalu
 |---|---|
 | **Sociolinguistics** | social variation: different people talk differently; same person differs by context |
 | Synchronic variation | a **snapshot of diachronic change** (some keep old forms, others pioneer new ones) |
+| **Intraspeaker variation** | **one** speaker varying across contexts (third wave) |
 | **Standardized** variety | "correct," prestigious, because spoken by the powerful |
 | **Minoritized** variety | "lazy," "wrong," because spoken by the less powerful |
 | **Covert prestige** | minoritized forms sound cool, unpretentious, friendly |
 | **Sociolinguistic variable** | "two ways of saying the same thing," counted as the **dependent variable** |
 | **Variationist sociolinguistics** | predict a linguistic dependent variable from social and linguistic **independent variables** |
+| **Categorical variable** | separate variants, counted as a **%** |
+| **Continuous variable** | lies on a number line (formants in Hz) |
+| **Lexical set** | keyword (PRICE, MOUTH) for all words with that vowel |
+| **Formants** | vocal-tract resonances; **F1** ≈ height, **F2** ≈ backness |
+| **Ethnography** | studying a community from the inside, long-term (Eckert) |
 
 | Variable | Kind |
 |---|---|
@@ -130,8 +136,10 @@ Overall ≈ Manner Maxim. Studied mostly in industrialized societies; the **Kalu
 |---|---|
 | Age | **apparent time**: Georgia Boomers sound more Southern than Gen Z |
 | Gender | **women often lead change**; Southern accent fading, women dropping it faster |
-| Region | Northern Cities Shift (receding): TRAP, LOT raise/front · Southern Vowel Shift (receding): DRESS, TRAP raise/front, FACE lowers/backs, PRIZE monophthong · **Low-Back Merger Shift** (spreading): LOT = THOUGHT, DRESS/TRAP lower/back · PIN/PEN merger in the South |
+| **Regional variation** | Northern Cities Shift (receding): TRAP, LOT raise/front · Southern Vowel Shift (receding): DRESS, TRAP raise/front, FACE lowers/backs, PRIZE monophthong · **Low-Back Merger Shift** (spreading): LOT = THOUGHT, DRESS/TRAP lower/back · PIN/PEN merger in the South |
 | SES | upper-class variants used more by **everyone** with **more attention to speech** (reading > careful > casual) |
+
+**Merger** = two sounds becoming one (LOT = THOUGHT: *cot* = *caught*; PIN = PEN).
 
 **African American English** (an **ethnolect**):
 
@@ -158,6 +166,12 @@ Stigma comes from **lack of social power**, not from the features; "wrong" is su
 | **Podesva 2011, Heath** | at a barbecue with LGBT friends: **falsetto, high pitch, high variability** = "diva" persona; not at work or with his dad |
 | **Jeong 2017** | Dumb Blonde (Monroe): high, breathy, high variability · Femme Fatale (Stanwyck): low, breathy, **low** variability · Screwball Heroine (Hepburn): low, modal/creaky, high variability |
 
+| Voice quality | Meaning |
+|---|---|
+| **Breathy** | air leaks through loose vocal folds |
+| **Modal** | ordinary voicing |
+| **Creaky** | low, irregular ("vocal fry") |
+
 Indexical meanings (Jeong):
 - low pitch = subverts gender norms
 - breathy = sultry
@@ -177,6 +191,7 @@ Personas today (Tech Bro, Trad Wife...) are often **exonyms**.
 | **Systematic sound change** | applies to every word with that sound in that position → regular correspondences |
 | **Cognate** | words descended from the same ancestral word |
 | **Grimm's Law** | PIE → Germanic: voiced stops → voiceless; voiceless stops → fricatives |
+| **Borrowing** | taking a word from another language (a **loanword**: *coffee, mutton*) |
 | **Swadesh list** | basic, easy-to-elicit, rarely borrowed words (not *coffee*: borrowed with the drink) |
 | **Language isolate** | no known relatives |
 | **Jespersen's Cycle** | negation weakens → gets reinforced → reinforcer becomes the negator → repeat |
@@ -211,7 +226,7 @@ Evidence for a family:
 | Austronesian | Tagalog, Hawaiian, Malagasy, Maori |
 | Afro-Asiatic | Arabic, Hebrew, Hausa, Amharic |
 | Kra-Dai | Thai, Lao |
-| Niger-Congo | Yoruba, Igbo, Zulu, Swahili |
+| Niger-Congo (Atlantic-Congo?) | Yoruba, Igbo, Zulu, Swahili |
 | Dravidian | Tamil, Telugu, Kannada |
 | Turkic | Turkish, Uzbek, Kazakh, Chuvash |
 | Kartvelian | Georgian |
@@ -222,7 +237,11 @@ Evidence for a family:
 Biggest by speakers: Indo-European (3.2 billion), Sino-Tibetan (1.4 billion).
 
 ### History of English
-- Lost: case (except pronouns, *'s*), *thou*, dual *wit*, most ablaut tense marking, *-en* plurals (*oxen, children* remain). Plus the Great Vowel Shift.
+**Grammatical change** = change in morphology or syntax (not sounds or meanings).
+
+**Case marking** = a noun's form showing its role: *he / him / his*.
+
+- Lost: case marking (except pronouns, *'s*), *thou*, dual *wit*, most ablaut tense marking, *-en* plurals (*oxen, children* remain). Plus the Great Vowel Shift.
 - **Norman Conquest 1066**: French gives the fancier word: *house/mansion, big/large, build/construct, gift/present, sheep/mutton, cow/beef*.
 - **Jespersen's Cycle**:
   - English: Old English *ic ne geseah* → Middle English *I ne ysauȝ nauȝt* → *I see not* → *I don't see*
@@ -230,6 +249,7 @@ Biggest by speakers: Indo-European (3.2 billion), Sino-Tibetan (1.4 billion).
   - pressures: mark negation clearly vs. be efficient; negate early
 
 ### Semantic change
+**Semantic change** = change in a word's meaning over time.
 
 | Type | Example |
 |---|---|
@@ -250,8 +270,11 @@ Biggest by speakers: Indo-European (3.2 billion), Sino-Tibetan (1.4 billion).
 ## Unit 12 — Endangered Languages
 
 - **~7,000 languages**; language vs. dialect is subjective ("a dialect with an army and a navy," Weinreich); **mutual intelligibility** is a semi-objective test.
+- **Creole** = a full native language born from contact (often from a **pidgin**).
 - New languages: **divergence** (North/South Korean; Brazilian/European Portuguese), **creolization** (Singlish).
-- **Power-law distribution**: a few huge, then a long tail (∝ ~1/rank). Examples: speakers per language; word frequency (**Zipf's Frequency Law**). **Not** a power law (bell curves): word length, human height.
+- **Power-law distribution**: a few huge, then a long tail (∝ ~1/rank). **Not** a power law (bell curves): word length, human height. Power laws:
+  - speakers per language
+  - word frequency (**Zipf's Frequency Law**)
 
 ### EGIDS (most → least vital)
 
@@ -272,6 +295,7 @@ Biggest by speakers: Indo-European (3.2 billion), Sino-Tibetan (1.4 billion).
 | Extinct | no use, no ethnic identity | Powhatan, Etruscan |
 
 ### Why languages die
+**Language shift** = a community switching languages and not passing its own on.
 
 | Cause | Examples |
 |---|---|
@@ -318,10 +342,12 @@ Other tools: bilingual signage (Irish, Basque, Welsh), Duolingo Navajo, media.
 | **Hypernym / hyponym** | broader (*animal*) / narrower (*poodle*) word |
 | **Vector** | ordered list of numbers (a point/arrow in space) |
 | **Cosine similarity** | how closely two vectors point the same way (purple ≈ violet) |
+| **Word vector** (embedding) | a word's meaning as a vector; similar usage → similar vectors |
+| **Nearest neighbors** | the words with the most similar vectors (*gay*: *cheerful* → *homosexual*) |
 | RGB vectors | color as 3 numbers (1800s) |
 | **Valence/arousal/dominance** | Osgood 1957: emotional meaning as 3 numbers (*win* .9/.7/.8); valence → **sentiment analysis** |
 | **Firth** | "You shall know a word by the company it keeps" |
-| **Word-by-context matrix** | counts of each word near each context word (*cute*: dog 2, cat 2, election 0) |
+| **Word-by-context** (word-context) **matrix** | counts of each word near each context word (*cute*: dog 2, cat 2, election 0) |
 | **Word2Vec** | guess a word from its context |
 | **GloVe** | probability of two words being neighbors |
 | **Pre-trained vectors** | downloaded, built from huge corpora; give models "*pills* ≈ *medicine*" for free |
@@ -333,10 +359,10 @@ Problem: one vector per type ignores **polysemy** (*mouse*) → represent **toke
 
 | | Masked LM (BERT) | Generative LM (ChatGPT, Llama, Gemini) |
 |---|---|---|
-| Predicts | blanked-out words (**15%**), from **both sides** | the **next word** from the **left** context |
+| Predicts | **masked-word prediction**: blanked-out words (**15%**), from **both sides** (**bidirectional**) | the **next word** from the **left** context |
 | Other task | **next-sentence prediction** | none: next-word prediction only |
 | Labels | from the corpus itself | from the corpus itself |
-| Then | **fine-tune** for downstream tasks (spam, hate speech, sentiment) | **human feedback** for helpful, honest, harmless (**alignment**) |
+| Then | after **pre-training**, **fine-tuning** for downstream tasks (spam, hate speech, sentiment) | **human feedback** for helpful, honest, harmless (**alignment**) |
 | Notes | "push-ups for many sports" | **teacher forcing**: predict word *i*+1 from the **actual** word *i* |
 
 | Humans | Computers |
@@ -366,6 +392,7 @@ Problem: one vector per type ignores **polysemy** (*mouse*) → represent **toke
 | older kids made a pidgin, younger made a language | Nicaraguan Sign Language (supports innateness **and** critical period) |
 | 525 vs. 1,116 words; replication ~4 million | thirty million word gap |
 | switching languages for different listeners | code-switching (Manner), not confusion |
+| % of a variant vs. formant values | categorical vs. continuous variable |
 | demographic categories | first wave |
 | locally meaningful groups (fishermen, Jocks/Burnouts) | second wave (Martha's Vineyard is **second**, not first) |
 | same speaker, different contexts, persona | third wave |
@@ -391,5 +418,6 @@ Problem: one vector per type ignores **polysemy** (*mouse*) → represent **toke
 | negation ↔ bad reviews / pricey chips | Potts / Freedman & Jurafsky |
 | "company it keeps" | Firth, distributional meaning |
 | fill in blanks from both sides | masked LM (BERT) |
+| similar words' vectors | nearest neighbors (cosine similarity) |
 | predict next word from the left | generative LM |
 | helpful, honest, harmless | alignment via human feedback |
